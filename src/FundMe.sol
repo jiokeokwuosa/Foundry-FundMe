@@ -47,7 +47,7 @@ contract FundMe {
         for (
             uint256 funderIndex = 0;
             funderIndex < funders.length;
-                // reading from storage is expensive
+            // reading from storage is expensive
             funderIndex++
         ) {
             address funder = funders[funderIndex];
