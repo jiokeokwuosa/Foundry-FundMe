@@ -70,3 +70,4 @@ withdraw:
 # make deploy ARGS="--network sepolia"
 # make test-integration
 # make test-unit
+# make fund
